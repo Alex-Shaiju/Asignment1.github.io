@@ -1,0 +1,120 @@
+- id: 1
+  title: Mona Lisa
+  artist: Leonardo da Vinci
+  year: 1503
+  category: Renaissance
+  description: The most famous portrait in the world, depicting a woman with an enigmatic
+    smile. Housed in the Louvre Museum in Paris.
+  image_url: https://upload.wikimedia.org/wikipedia/commons/thumb/e/ec/Mona_Lisa%2C_by_Leonardo_da_Vinci%2C_from_C2RMF_retouched.jpg/800px-Mona_Lisa%2C_by_Leonardo_da_Vinci%2C_from_C2RMF_retouched.jpg
+  similar_works:
+  - The Last Supper
+  - Ginevra de' Benci
+  - Lady with an Ermine
+- id: 2
+  title: The Starry Night
+  artist: Vincent van Gogh
+  year: 1889
+  category: Post-Impressionism
+  description: "An iconic painting showing a swirling night sky over a village, painted\
+    \ from memory during van Gogh's stay at an asylum in Saint-R\xE9my."
+  image_url: https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/Van_Gogh_-_Starry_Night_-_Google_Art_Project.jpg/1200px-Van_Gogh_-_Starry_Night_-_Google_Art_Project.jpg
+  similar_works:
+  - Sunflowers
+  - Irises
+  - "Caf\xE9 Terrace at Night"
+- id: 3
+  title: The Kiss
+  artist: Gustav Klimt
+  year: 1908
+  category: Art Nouveau
+  description: A masterpiece of the Vienna Secession movement, depicting a couple
+    embracing in elaborate gold-colored robes with geometric patterns.
+  image_url: https://upload.wikimedia.org/wikipedia/commons/thumb/f/f3/Gustav_Klimt_016.jpg/800px-Gustav_Klimt_016.jpg
+  similar_works:
+  - The Tree of Life
+  - Portrait of Adele Bloch-Bauer I
+  - Judith and the Head of Holofernes
+- id: 4
+  title: Girl with a Pearl Earring
+  artist: Johannes Vermeer
+  year: 1665
+  category: Dutch Golden Age
+  description: Often called the 'Mona Lisa of the North,' this intimate portrait features
+    a girl wearing an exotic dress and a large pearl earring.
+  image_url: https://upload.wikimedia.org/wikipedia/commons/thumb/0/0f/1665_Girl_with_a_Pearl_Earring.jpg/800px-1665_Girl_with_a_Pearl_Earring.jpg
+  similar_works:
+  - The Milkmaid
+  - View of Delft
+  - The Concert
+- id: 5
+  title: The Scream
+  artist: Edvard Munch
+  year: 1893
+  category: Expressionism
+  description: An iconic image of modern anxiety and alienation, showing a figure
+    with an agonized expression against a tumultuous orange sky.
+  image_url: https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Edvard_Munch%2C_1893%2C_The_Scream%2C_oil%2C_tempera_and_pastel_on_cardboard%2C_91_x_73_cm%2C_National_Gallery_of_Norway.jpg/800px-Edvard_Munch%2C_1893%2C_The_Scream%2C_oil%2C_tempera_and_pastel_on_cardboard%2C_91_x_73_cm%2C_National_Gallery_of_Norway.jpg
+  similar_works:
+  - The Madonna
+  - Vampire
+  - The Dance of Life
+- id: 6
+  title: The Birth of Venus
+  artist: Sandro Botticelli
+  year: 1486
+  category: Renaissance
+  description: A masterpiece depicting the goddess Venus emerging from the sea as
+    a fully grown woman, arriving at the shore after her birth.
+  image_url: https://upload.wikimedia.org/wikipedia/commons/thumb/0/0b/Sandro_Botticelli_-_La_nascita_di_Venere_-_Google_Art_Project_-_edited.jpg/1200px-Sandro_Botticelli_-_La_nascita_di_Venere_-_Google_Art_Project_-_edited.jpg
+  similar_works:
+  - Primavera
+  - The Annunciation
+  - Madonna of the Magnificat
+- id: 7
+  title: Water Lilies
+  artist: Claude Monet
+  year: 1919
+  category: Impressionism
+  description: Part of a series of approximately 250 oil paintings depicting Monet's
+    flower garden at Giverny, capturing the play of light on water.
+  image_url: https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Claude_Monet_-_Water_Lilies_-_1906%2C_Ryerson.jpg/1200px-Claude_Monet_-_Water_Lilies_-_1906%2C_Ryerson.jpg
+  similar_works:
+  - Impression, Sunrise
+  - Woman with a Parasol
+  - The Japanese Bridge
+- id: 8
+  title: The Persistence of Memory
+  artist: "Salvador Dal\xED"
+  year: 1931
+  category: Surrealism
+  description: One of the most recognizable works of Surrealism, featuring melting
+    clocks in a dreamlike landscape, exploring concepts of time and reality.
+  image_url: https://upload.wikimedia.org/wikipedia/en/d/dd/The_Persistence_of_Memory.jpg
+  similar_works:
+  - The Elephants
+  - Swans Reflecting Elephants
+  - The Burning Giraffe
+- id: 9
+  title: The Creation of Adam
+  artist: Michelangelo
+  year: 1512
+  category: Renaissance
+  description: A fresco painting on the ceiling of the Sistine Chapel, depicting God
+    giving life to Adam, the first man, with their fingers nearly touching.
+  image_url: https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/Michelangelo_-_Creation_of_Adam_%28cropped%29.jpg/1200px-Michelangelo_-_Creation_of_Adam_%28cropped%29.jpg
+  similar_works:
+  - The Last Judgment
+  - David
+  - "Piet\xE0"
+- id: 10
+  title: Guernica
+  artist: Pablo Picasso
+  year: 1937
+  category: Cubism
+  description: A powerful anti-war painting created in response to the bombing of
+    Guernica during the Spanish Civil War, showing the tragedies of war.
+  image_url: https://upload.wikimedia.org/wikipedia/en/thumb/7/74/PicassoGuernica.jpg/1200px-PicassoGuernica.jpg
+  similar_works:
+  - Les Demoiselles d'Avignon
+  - The Weeping Woman
+  - The Old Guitarist

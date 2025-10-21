@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Elegance Art Gallery</title>
+    
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Open+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome Icons -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    
+    <!-- Custom CSS -->
+    <link href="style.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-primary fixed-top" id="mainNav" style="display: none;">
+        <div class="container">
+            <a class="navbar-brand" href="#home">
+                <i class="fas fa-palette me-2"></i>
+                Elegance Gallery
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav me-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="#home">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#gallery">Art Display</a>
+                    </li>
+                </ul>
+                <ul class="navbar-nav">
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" id="userDropdown" role="button" data-bs-toggle="dropdown">
+                            <i class="fas fa-user me-1"></i>
+                            <span id="navUsername">User</span>
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="#" onclick="logout()"><i class="fas fa-sign-out-alt me-2"></i>Logout</a></li>
+                        </ul>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main id="mainContent">
+        
+        <!-- Login Page -->
+        <section id="loginPage" class="auth-page">
+            <div class="container-fluid vh-100">
+                <div class="row h-100">
+                    <div class="col-lg-6 bg-primary d-flex align-items-center justify-content-center text-white">
+                        <div class="text-center">
+                            <i class="fas fa-palette display-1 mb-4"></i>
+                            <h1 class="display-4 mb-3">Elegance Art Gallery</h1>
+                            <p class="lead">Discover the world's most magnificent artworks</p>
+                        </div>
+                    </div>
+                    <div class="col-lg-6 d-flex align-items-center justify-content-center">
+                        <div class="auth-form">
+                            <h2 class="text-center mb-4">Welcome Back</h2>
+                            <form id="loginForm">
+                                <div class="mb-3">
+                                    <label for="loginUsername" class="form-label">Username</label>
+                                    <input type="text" class="form-control" id="loginUsername" required>
+                                </div>
+                                <div class="mb-3">
+                                    <label for="loginPassword" class="form-label">Password</label>
+                                    <input type="password" class="form-control" id="loginPassword" required>
+                                </div>
+                                <div class="d-grid">
+                                    <button type="submit" class="btn btn-primary btn-lg">Login</button>
+                                </div>
+                            </form>
+                            <div class="text-center mt-3">
+                                <p>Don't have an account? <a href="#signup" class="text-decoration-none">Sign Up</a></p>
+                            </div>
+                            <div id="loginAlert" class="alert" style="display: none;"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Signup Page -->
+        <section id="signupPage" class="auth-page" style="display: none;">
+            <div class="container-fluid vh-100">
+                <div class="row h-100">
+                    <div class="col-lg-6 bg-primary d-flex align-items-center justify-content-center text-white">
+                        <div class="text-center">
+                            <i class="fas fa-user-plus display-1 mb-4"></i>
+                            <h1 class="display-4 mb-3">Join Our Gallery</h1>
+                            <p class="lead">Create an account to explore our collection</p>
+                        </div>
+                    </div>
+                    <div class="col-lg-6 d-flex align-items-center justify-content-center">
+                        <div class="auth-form">
+                            <h2 class="text-center mb-4">Create Account</h2>
+                            <form id="signupForm">
+                                <div class="mb-3">
+                                    <label for="signupFullName" class="form-label">Full Name</label>
+                                    <input type="text" class="form-control" id="signupFullName" required>
+                                </div>
+                                <div class="mb-3">
+                                    <label for="signupEmail" class="form-label">Email</label>
+                                    <input type="email" class="form-control" id="signupEmail" required>
+                                </div>
+                                <div class="mb-3">
+                                    <label for="signupUsername" class="form-label">Username</label>
+                                    <input type="text" class="form-control" id="signupUsername" required>
+                                </div>
+                                <div class="mb-3">
+                                    <label for="signupPassword" class="form-label">Password</label>
+                                    <input type="password" class="form-control" id="signupPassword" required>
+                                </div>
+                                <div class="mb-3">
+                                    <label for="confirmPassword" class="form-label">Confirm Password</label>
+                                    <input type="password" class="form-control" id="confirmPassword" required>
+                                </div>
+                                <div class="d-grid">
+                                    <button type="submit" class="btn btn-primary btn-lg">Sign Up</button>
+                                </div>
+                            </form>
+                            <div class="text-center mt-3">
+                                <p>Already have an account? <a href="#login" class="text-decoration-none">Login</a></p>
+                            </div>
+                            <div id="signupAlert" class="alert" style="display: none;"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Gallery Home Page -->
+        <section id="homePage" class="page-section" style="display: none;">
+            <div class="hero-section">
+                <div class="container">
+                    <div class="row align-items-center min-vh-100">
+                        <div class="col-lg-6">
+                            <h1 class="display-3 mb-4">Welcome to <span class="text-primary">Elegance</span></h1>
+                            <p class="lead mb-4">Discover the world's most magnificent artworks, from Renaissance masterpieces to modern marvels. Our curated collection showcases the finest examples of human creativity and artistic expression.</p>
+                            <a href="#gallery" class="btn btn-primary btn-lg me-3">
+                                <i class="fas fa-images me-2"></i>
+                                Explore Collection
+                            </a>
+                        </div>
+                        <div class="col-lg-6">
+                            <div id="featuredCarousel" class="carousel slide" data-bs-ride="carousel">
+                                <div class="carousel-inner">
+                                    <div class="carousel-item active">
+                                        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ec/Mona_Lisa%2C_by_Leonardo_da_Vinci%2C_from_C2RMF_retouched.jpg/800px-Mona_Lisa%2C_by_Leonardo_da_Vinci%2C_from_C2RMF_retouched.jpg" class="d-block w-100 carousel-image" alt="Mona Lisa">
+                                        <div class="carousel-caption">
+                                            <h5>Mona Lisa</h5>
+                                            <p>Leonardo da Vinci, 1503</p>
+                                        </div>
+                                    </div>
+                                    <div class="carousel-item">
+                                        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/Van_Gogh_-_Starry_Night_-_Google_Art_Project.jpg/1200px-Van_Gogh_-_Starry_Night_-_Google_Art_Project.jpg" class="d-block w-100 carousel-image" alt="The Starry Night">
+                                        <div class="carousel-caption">
+                                            <h5>The Starry Night</h5>
+                                            <p>Vincent van Gogh, 1889</p>
+                                        </div>
+                                    </div>
+                                    <div class="carousel-item">
+                                        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f3/Gustav_Klimt_016.jpg/800px-Gustav_Klimt_016.jpg" class="d-block w-100 carousel-image" alt="The Kiss">
+                                        <div class="carousel-caption">
+                                            <h5>The Kiss</h5>
+                                            <p>Gustav Klimt, 1908</p>
+                                        </div>
+                                    </div>
+                                </div>
+                                <button class="carousel-control-prev" type="button" data-bs-target="#featuredCarousel" data-bs-slide="prev">
+                                    <span class="carousel-control-prev-icon"></span>
+                                </button>
+                                <button class="carousel-control-next" type="button" data-bs-target="#featuredCarousel" data-bs-slide="next">
+                                    <span class="carousel-control-next-icon"></span>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Art Display Page -->
+        <section id="galleryPage" class="page-section" style="display: none;">
+            <div class="container py-5">
+                <div class="row">
+                    <div class="col-12">
+                        <h1 class="display-4 text-center mb-5">Our Collection</h1>
+                        
+                        <!-- Search and Filter Controls -->
+                        <div class="row mb-4">
+                            <div class="col-md-6">
+                                <div class="input-group">
+                                    <input type="text" class="form-control" id="searchInput" placeholder="Search by title or artist...">
+                                    <button class="btn btn-outline-primary" type="button" id="searchBtn">
+                                        <i class="fas fa-search"></i>
+                                    </button>
+                                </div>
+                            </div>
+                            <div class="col-md-6">
+                                <select class="form-select" id="categoryFilter">
+                                    <option value="all">All Categories</option>
+                                    <option value="Renaissance">Renaissance</option>
+                                    <option value="Post-Impressionism">Post-Impressionism</option>
+                                    <option value="Art Nouveau">Art Nouveau</option>
+                                    <option value="Dutch Golden Age">Dutch Golden Age</option>
+                                    <option value="Expressionism">Expressionism</option>
+                                    <option value="Impressionism">Impressionism</option>
+                                    <option value="Surrealism">Surrealism</option>
+                                    <option value="Cubism">Cubism</option>
+                                </select>
+                            </div>
+                        </div>
+                        
+                        <!-- Artworks Grid -->
+                        <div id="artworksGrid" class="row g-4">
+                            <!-- Artworks will be dynamically inserted here -->
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Individual Art Piece Page -->
+        <section id="artDetailPage" class="page-section" style="display: none;">
+            <div class="container py-5">
+                <div class="row">
+                    <div class="col-12 mb-3">
+                        <nav aria-label="breadcrumb">
+                            <ol class="breadcrumb">
+                                <li class="breadcrumb-item"><a href="#home">Home</a></li>
+                                <li class="breadcrumb-item"><a href="#gallery">Gallery</a></li>
+                                <li class="breadcrumb-item active" id="breadcrumbTitle">Artwork</li>
+                            </ol>
+                        </nav>
+                    </div>
+                </div>
+                
+                <div class="row">
+                    <div class="col-lg-8">
+                        <div class="art-image-container mb-4">
+                            <img id="artDetailImage" src="" alt="" class="img-fluid rounded shadow-lg">
+                        </div>
+                    </div>
+                    <div class="col-lg-4">
+                        <div class="art-info">
+                            <h1 id="artDetailTitle" class="display-5 mb-3"></h1>
+                            <div class="artist-info mb-3">
+                                <h3 id="artDetailArtist" class="text-muted mb-1"></h3>
+                                <p id="artDetailYear" class="text-muted"></p>
+                            </div>
+                            <span id="artDetailCategory" class="badge bg-primary mb-4"></span>
+                            <p id="artDetailDescription" class="lead mb-4"></p>
+                            
+                            <!-- Navigation buttons -->
+                            <div class="d-flex gap-2 mb-4">
+                                <button id="prevArtBtn" class="btn btn-outline-primary" onclick="navigateArt('prev')">
+                                    <i class="fas fa-chevron-left me-2"></i>Previous
+                                </button>
+                                <button id="nextArtBtn" class="btn btn-outline-primary" onclick="navigateArt('next')">
+                                    Next<i class="fas fa-chevron-right ms-2"></i>
+                                </button>
+                            </div>
+                            
+                            <a href="#gallery" class="btn btn-secondary">
+                                <i class="fas fa-arrow-left me-2"></i>Back to Gallery
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Similar Artworks Section -->
+                <div class="row mt-5">
+                    <div class="col-12">
+                        <h3 class="mb-4">Similar Artworks in this Category</h3>
+                        <div id="similarArtworks" class="row g-3">
+                            <!-- Similar artworks will be inserted here -->
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white py-4 mt-5" id="mainFooter" style="display: none;">
+        <div class="container text-center">
+            <p>&copy; 2025 Elegance Art Gallery. All rights reserved.</p>
+            <p class="mb-0">Discover, Appreciate, Inspire</p>
+        </div>
+    </footer>
+
+    <!-- Loading Overlay -->
+    <div id="loadingOverlay" class="loading-overlay" style="display: none;">
+        <div class="spinner-border text-primary" role="status">
+            <span class="visually-hidden">Loading...</span>
+        </div>
+    </div>
+
+    <!-- Toast Notifications -->
+    <div class="toast-container position-fixed bottom-0 end-0 p-3">
+        <div id="toastNotification" class="toast" role="alert">
+            <div class="toast-header">
+                <i class="fas fa-info-circle text-primary me-2"></i>
+                <strong class="me-auto">Notification</strong>
+                <button type="button" class="btn-close" data-bs-dismiss="toast"></button>
+            </div>
+            <div class="toast-body" id="toastMessage">
+                <!-- Toast message will be inserted here -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Bootstrap 5 JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <!-- Custom JavaScript -->
+    <script src="app.js"></script>
+</body>
+</html>
